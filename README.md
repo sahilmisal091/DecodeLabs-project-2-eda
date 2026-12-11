@@ -9,7 +9,7 @@
 ![Notebook](https://img.shields.io/badge/Jupyter-Notebook-F37626)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-![E-Commerce Dashboard](images/16_ecommerce_dashboard.png)
+![E-Commerce Dashboard](images/ecommerce_dashboard.png)
 
 ---
 
