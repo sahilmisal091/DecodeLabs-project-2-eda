@@ -184,5 +184,3 @@ Python · pandas · NumPy · Matplotlib · Seaborn · openpyxl · Jupyter
 ## 🙌 Acknowledgements
 Completed as **Project 2: Exploratory Data Analysis** of the DecodeLabs Industrial Training Kit (Batch 2026).
 
-## 👤 Author
-**sahil misal** · [LinkedIn]([https://www.linkedin.com/in/sahilmisal/]) · [GitHub]([https://github.com/sahilmisal091])
