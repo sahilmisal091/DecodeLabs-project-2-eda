@@ -170,5 +170,5 @@ The notebook reads `../data/cleaned_dataset.xlsx` and re-saves the dashboard to 
 Python · pandas · NumPy · Matplotlib · Seaborn · openpyxl · Jupyter
 
 ## 🙌 Acknowledgements
-Completed as **Project 2: Exploratory Data Analysis** of the DecodeLabs Industrial Training Kit (Batch 2026).
+Completed as **Project 2: Exploratory Data Analysis** of the DecodeLabs .
 
