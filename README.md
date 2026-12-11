@@ -114,18 +114,6 @@ Following the **Input → Process → Output** framework from the training kit:
 - `Quantity`, `UnitPrice` and `ItemsInCart` have **0 outliers**.
 - `TotalPrice` correlates with `UnitPrice` (r = 0.72) and `Quantity` (r = 0.62) — expected by construction. `Quantity` and `UnitPrice` are independent (r = 0.01). Correlation ≠ causation.
 
-## 🖼 Visual Evidence
-
-| | |
-|---|---|
-| ![Monthly trend](images/11_monthly_trend.png) | ![Revenue by product](images/06_revenue_by_product.png) |
-| **Monthly revenue & order volume** | **Revenue by product** |
-| ![Status by product](images/07_status_by_product.png) | ![Correlation](images/15_correlation_matrices.png) |
-| **Order status mix by product** | **Pearson & Spearman correlation** |
-| ![Outliers](images/14_outlier_boxplots.png) | ![Seasonality](images/13_seasonality_weekday.png) |
-| **Outlier box plots** | **Seasonality & weekday pattern** |
-
-All 16 figures are in [`images/`](images/).
 
 ## 💡 Recommendations
 
